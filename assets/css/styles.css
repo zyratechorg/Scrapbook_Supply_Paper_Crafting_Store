@@ -123,7 +123,7 @@ select {
   min-height: 38px;
   color: var(--muted);
   font-size: 0.78rem;
-  font-weight: 600;
+  font-weight: 500;
   white-space: nowrap;
   transition: color 180ms ease;
 }
@@ -166,6 +166,16 @@ select {
   color: var(--brand-rose);
 }
 
+.brand-mark svg {
+  transition: transform 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+a:hover .brand-mark svg,
+button:hover .brand-mark svg,
+.brand-mark:hover svg {
+  transform: rotate(-12deg) scale(1.1);
+}
+
 
 
 .btn-primary,
@@ -179,7 +189,7 @@ select {
   min-height: 64px;
   width: 100%;
   padding: 0.75rem 1.5rem;
-  font-weight: 700;
+  font-weight: 500;
   font-size: 0.95rem;
   line-height: 1.2;
   text-align: center;
@@ -268,50 +278,22 @@ select {
 
 .hero-section {
   position: relative;
-  min-height: clamp(700px, 88vh, 940px);
-  display: grid;
-  align-items: center;
   overflow: hidden;
   border-bottom: 1px solid var(--line);
   isolation: isolate;
-}
-
-.hero-bg {
-  position: absolute;
-  inset: 0;
-  z-index: -3;
-  background-position: center;
-  background-size: cover;
-  transform: scale(1.02);
-}
-
-.hero-section::before {
-  position: absolute;
-  inset: 0;
-  z-index: -2;
-  content: "";
-  background:
-    linear-gradient(90deg, color-mix(in srgb, var(--cream) 92%, transparent), color-mix(in srgb, var(--cream) 58%, transparent) 48%, rgba(0, 0, 0, 0.16)),
-    linear-gradient(180deg, rgba(0, 0, 0, 0.1), color-mix(in srgb, var(--cream) 76%, transparent));
-}
-
-.dark .hero-section::before {
-  background:
-    linear-gradient(90deg, rgba(23, 21, 20, 0.92), rgba(23, 21, 20, 0.64) 48%, rgba(23, 21, 20, 0.18)),
-    linear-gradient(180deg, rgba(0, 0, 0, 0.1), rgba(23, 21, 20, 0.82));
 }
 
 .hero-title {
   max-width: 1040px;
   margin-inline: auto;
   font-family: "Playfair Display", serif;
-  font-size: clamp(3rem, 8vw, 6.4rem);
-  font-weight: 800;
+  font-size: clamp(1.8rem, 4vw, 3.2rem);
+  font-weight: 500;
   line-height: 1.15;
   letter-spacing: -0.015em;
   text-wrap: balance;
   overflow-wrap: anywhere;
-  text-shadow: 0 18px 46px rgba(41, 37, 34, 0.18);
+  text-shadow: 0 18px 46px rgba(41, 37, 34, 0.08);
 }
 
 .hero-copy {
@@ -340,7 +322,7 @@ select {
   background: color-mix(in srgb, var(--paper) 88%, transparent);
   color: var(--brand-rose);
   font-size: 0.72rem;
-  font-weight: 800;
+  font-weight: 500;
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
@@ -367,8 +349,8 @@ select {
   max-width: 820px;
   margin-inline: auto;
   font-family: "Playfair Display", serif;
-  font-size: clamp(2.1rem, 5vw, 4.6rem);
-  font-weight: 800;
+  font-size: clamp(1.6rem, 3.6vw, 2.8rem);
+  font-weight: 500;
   line-height: 1.15;
   letter-spacing: 0;
   text-wrap: balance;
@@ -434,14 +416,14 @@ select {
 }
 
 .product-meta {
-  min-height: 4rem;
+  min-height: 2rem;
   display: flex;
   align-items: flex-start;
   justify-content: center;
 }
 
 .product-title {
-  min-height: 5.5rem;
+  min-height: 2.2rem;
   display: flex;
   align-items: flex-start;
   justify-content: center;
@@ -501,7 +483,7 @@ select {
   display: grid;
   width: 100%;
   max-width: 100%;
-  min-height: 490px;
+  min-height: 380px;
   grid-template-columns: 1fr 0.86fr;
   grid-template-rows: 1fr 1fr;
   gap: 1rem;
@@ -521,7 +503,7 @@ select {
   background: color-mix(in srgb, var(--paper) 84%, transparent);
   color: var(--muted);
   font-size: 0.72rem;
-  font-weight: 700;
+  font-weight: 500;
 }
 
 .tag-pill::before {
@@ -840,7 +822,7 @@ select {
   }
 
   .image-stack {
-    min-height: 420px;
+    min-height: 320px;
   }
 
   /* ── Hero: center heading, copy & buttons on tablet + mobile ── */
@@ -871,7 +853,7 @@ select {
   .hero-actions .btn-secondary {
     flex: 1 1 auto;
     min-width: 180px;
-    max-width: 260px;
+    max-width: 300px;
     text-align: center;
     justify-content: center;
   }
@@ -930,8 +912,6 @@ select {
 
   /* ── Hero centering ── */
   .hero-section {
-    min-height: 760px;
-    align-items: end;
     padding-bottom: 3rem;
   }
 
@@ -967,7 +947,7 @@ select {
   .section .btn-primary,
   .section .btn-secondary,
   .section .btn-ghost {
-    width: min(100%, 260px) !important;
+    width: min(100%, 300px) !important;
     min-height: 48px;
     margin-inline: auto;
   }
@@ -1152,12 +1132,12 @@ select {
   }
 
   .hero-title {
-    font-size: clamp(2.75rem, 13vw, 4.6rem);
+    font-size: clamp(2rem, 8vw, 2.8rem);
     line-height: 1;
   }
 
   .section-title {
-    font-size: clamp(2rem, 8.2vw, 3.35rem);
+    font-size: clamp(1.5rem, 6vw, 2.2rem);
   }
 
   .image-stack {
@@ -1168,7 +1148,7 @@ select {
 
   .image-stack .image-frame,
   .image-stack .image-frame:first-child {
-    min-height: 240px;
+    min-height: 180px;
     grid-row: auto;
   }
 
@@ -1198,7 +1178,7 @@ select {
   .section .btn-primary,
   .section .btn-secondary,
   .section .btn-ghost {
-    width: min(100%, 236px) !important;
+    width: min(100%, 280px) !important;
   }
 
   .site-shell,
@@ -1231,7 +1211,7 @@ select {
   }
 
   .hero-title {
-    font-size: clamp(2.45rem, 12.2vw, 3.05rem);
+    font-size: clamp(1.8rem, 10vw, 2.4rem);
   }
 
   .hero-copy {
@@ -1244,7 +1224,7 @@ select {
   }
 
   .section-title {
-    font-size: clamp(1.82rem, 8.8vw, 2.35rem);
+    font-size: clamp(1.4rem, 7vw, 1.8rem);
   }
 
   .slider-row {
@@ -1269,4 +1249,67 @@ select {
   .mobile-panel {
     max-width: 100%;
   }
+}
+
+/* Global Typography Overrides */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 500 !important;
+}
+p {
+  font-weight: 400 !important;
+}
+
+/* Authentication Pages Layout Optimizations */
+body[data-page="login"],
+body[data-page="signup"] {
+  padding-top: 0 !important;
+}
+
+body[data-page="login"] .section,
+body[data-page="signup"] .section {
+  min-height: 100vh !important;
+  min-height: 100dvh !important;
+  padding-block: 1.5rem !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+body[data-page="login"] .paper-card,
+body[data-page="signup"] .paper-card {
+  padding: 1.5rem !important;
+  gap: 0.65rem !important;
+}
+
+body[data-page="login"] .btn-primary,
+body[data-page="login"] .btn-ghost,
+body[data-page="signup"] .btn-primary,
+body[data-page="signup"] .btn-ghost {
+  min-height: 48px !important;
+  padding-block: 0.5rem !important;
+}
+
+body[data-page="login"] .mb-6,
+body[data-page="signup"] .mb-6 {
+  margin-bottom: 0.5rem !important;
+}
+
+body[data-page="login"] .mb-5,
+body[data-page="signup"] .mb-5 {
+  margin-bottom: 0.25rem !important;
+}
+
+body[data-page="login"] .mt-4,
+body[data-page="signup"] .mt-4 {
+  margin-top: 0.25rem !important;
+}
+
+body[data-page="login"] .mt-8,
+body[data-page="signup"] .mt-8 {
+  margin-top: 0.5rem !important;
+}
+
+body[data-page="login"] .contact-input,
+body[data-page="signup"] .contact-input {
+  padding: 0.65rem 0.9rem !important;
 }
