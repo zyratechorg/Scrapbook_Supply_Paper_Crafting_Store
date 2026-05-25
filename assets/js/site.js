@@ -1,20 +1,21 @@
 (() => {
   const image = {
-    journal: "https://images.unsplash.com/photo-1685478237575-d79da41ba341?auto=format&fit=crop&w=2200&q=82",
-    desk: "https://images.unsplash.com/photo-1767216516661-deb40df6f489?auto=format&fit=crop&w=2200&q=82",
-    hands: "https://images.unsplash.com/photo-1771440047966-c498de469922?auto=format&fit=crop&w=2200&q=82",
-    redTools: "https://images.unsplash.com/photo-1771440048219-9db5129167fd?auto=format&fit=crop&w=2200&q=82",
-    goldTools: "https://images.unsplash.com/photo-1688565826068-f3f79f724a9d?auto=format&fit=crop&w=2200&q=82",
-    pastel: "https://images.unsplash.com/photo-1764818958908-d5efcec563d1?auto=format&fit=crop&w=2200&q=82",
-    workshop: "https://images.unsplash.com/photo-1766932901295-d4185660341b?auto=format&fit=crop&w=2200&q=82",
-    handmade: "https://unsplash.com/photos/Ka1nkR5U7F4/download?force=true&w=1800",
-    texture: "https://unsplash.com/photos/ISIJfoE626Q/download?force=true&w=1800",
-    floralBook: "https://unsplash.com/photos/dQzBpNfjNkE/download?force=true&w=1800",
-    storage: "https://unsplash.com/photos/VMe9WlhA93o/download?force=true&w=1800",
-    washi: "https://unsplash.com/photos/nxFeMHnu2BA/download?force=true&w=1800",
-    vintage: "https://unsplash.com/photos/wkICQ7ooLZc/download?force=true&w=2200",
-    collage: "https://unsplash.com/photos/ug_WtjzDnW4/download?force=true&w=2200",
-    openBook: "https://unsplash.com/photos/fMkO2pnEiK0/download?force=true&w=2200"
+    journal: "assets/images/vintage_journal.png",
+    desk: "assets/images/vintage_journal.png",
+    hands: "assets/images/scrapbook_hands.png",
+    redTools: "assets/images/craft_tools.png",
+    goldTools: "assets/images/craft_tools.png",
+    pastel: "assets/images/paper_textures.png",
+    workshop: "assets/images/scrapbook_hands.png",
+    handmade: "assets/images/paper_textures.png",
+    texture: "assets/images/paper_textures.png",
+    floralBook: "assets/images/vintage_journal.png",
+    storage: "assets/images/craft_tools.png",
+    washi: "assets/images/craft_tools.png",
+    vintage: "assets/images/vintage_journal.png",
+    collage: "assets/images/scrapbook_hands.png",
+    openBook: "assets/images/vintage_journal.png",
+    kit: "assets/images/craft_kit.png"
   };
 
   const imageSets = {
@@ -58,7 +59,7 @@
           items: [
             item("Blush Archive", "Vintage roses, ledger paper, and pearl vellum for romantic layouts.", "24 sheets", "$18", image.floralBook, "layers"),
             item("Sage Botanical", "Pressed leaf motifs, soft grid backs, and calm green solids.", "30 sheets", "$22", image.openBook, "new"),
-            item("Weekend Stories", "Warm neutrals, tiny labels, and photo-ready title pieces.", "kit", "$34", image.journal, "bundle")
+            item("Weekend Stories", "Warm neutrals, tiny labels, and photo-ready title pieces.", "kit", "$34", image.kit, "bundle")
           ]
         },
         {
@@ -136,9 +137,9 @@
           copy: "Our kits include paper, embellishments, trims, prompts, and a studio recipe card for confident layering.",
           images: imageSets.paper,
           items: [
-            item("Spring Keepsake Box", "Soft botanical layers for milestones, garden notes, and weekend photos.", "12 projects", "$48", image.floralBook, "seasonal"),
+            item("Spring Keepsake Box", "Soft botanical layers for milestones, garden notes, and weekend photos.", "12 projects", "$48", image.kit, "seasonal"),
             item("Market Morning Mini", "Envelope album, tape tabs, label stickers, and citrus-toned details.", "album", "$42", image.desk, "fresh"),
-            item("Heritage Pages", "Vintage paper, delicate frames, and guided prompts for family stories.", "album kit", "$56", image.vintage, "premium")
+            item("Heritage Pages", "Vintage paper, delicate frames, and guided prompts for family stories.", "album kit", "$56", image.kit, "premium")
           ]
         },
         {
@@ -747,7 +748,7 @@
           <a href="index.html" class="flex shrink-0 items-center gap-3" aria-label="Paperie and Petal home">
             <span class="brand-mark"><i data-lucide="scissors"></i></span>
             <span class="leading-tight">
-              <span class="block font-display text-xl font-bold">Paperie & Petal</span>
+              <span class="block font-display text-lg font-medium whitespace-nowrap">Paperie & Petal</span>
             </span>
           </a>
           <nav class="desktop-nav mx-auto hidden items-center gap-3 xl:flex" aria-label="Primary navigation">${desktopLinks}</nav>
@@ -762,7 +763,7 @@
       <div class="mobile-scrim" data-close-menu></div>
       <aside class="mobile-panel" aria-label="Mobile navigation" aria-hidden="true">
         <div class="flex items-center justify-between gap-3">
-          <span class="font-display text-2xl font-bold">Paperie & Petal</span>
+          <span class="font-display text-xl font-medium whitespace-nowrap">Paperie & Petal</span>
           <button class="icon-btn" type="button" aria-label="Close menu" data-close-menu><i data-lucide="x"></i></button>
         </div>
         <nav class="mt-8 grid gap-3" aria-label="Mobile primary navigation">${mobileLinks}</nav>
@@ -785,13 +786,14 @@
             <div class="flex flex-col items-center text-center">
               <div class="flex items-center justify-center gap-3">
                 <span class="brand-mark"><i data-lucide="scissors"></i></span>
-                <span class="font-display text-3xl font-bold">Paperie &amp; Petal</span>
+                <span class="font-display text-2xl font-medium whitespace-nowrap">Paperie &amp; Petal</span>
               </div>
               <p class="section-copy mt-5 max-w-md">A boutique scrapbook supply and paper crafting studio for elegant collections, refined tools, workshops, and handmade inspiration.</p>
               <div class="mt-6 flex justify-center gap-2">
-                <a class="icon-btn" href="inspiration-gallery.html" aria-label="Inspiration"><i data-lucide="image"></i></a>
-                <a class="icon-btn" href="workshops.html" aria-label="Workshops"><i data-lucide="calendar-heart"></i></a>
-                <a class="icon-btn" href="contact.html" aria-label="Contact"><i data-lucide="send"></i></a>
+                <a class="icon-btn" href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                <a class="icon-btn" href="https://pinterest.com" target="_blank" rel="noopener noreferrer" aria-label="Pinterest"><i data-lucide="pinterest"></i></a>
+                <a class="icon-btn" href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+                <a class="icon-btn" href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i data-lucide="youtube"></i></a>
               </div>
             </div>
             ${footerColumn("Shop", [["Collections", "collections.html"], ["Craft Tools", "craft-tools.html"], ["Pricing", "pricing.html"]])}
@@ -810,7 +812,7 @@
   function footerColumn(title, links) {
     return `
       <div class="flex flex-col items-center text-center">
-        <h3 class="font-display text-2xl font-bold">${title}</h3>
+        <h3 class="font-display text-lg font-medium whitespace-nowrap">${title}</h3>
         <div class="mt-4 grid gap-3">
           ${links.map(([label, href]) => `<a class="nav-link w-fit mx-auto" href="${href}">${label}</a>`).join("")}
         </div>
@@ -821,15 +823,21 @@
   function renderHero(hero) {
     return `
       <section class="hero-section">
-        <div class="hero-bg" style="background-image:url('${hero.image}')"></div>
-        <div class="site-shell py-24">
-          <div class="reveal max-w-4xl mx-auto flex flex-col items-center text-center">
-            <span class="eyebrow">${hero.eyebrow}</span>
-            <h1 class="hero-title mt-6">${highlightLastWord(hero.title)}</h1>
-            <p class="hero-copy mt-7">${hero.copy}</p>
-            <div class="hero-actions mt-9 flex flex-col sm:flex-row flex-wrap justify-center items-stretch gap-4">
-              <a class="btn-primary px-8 py-5 text-base w-full sm:w-64 min-h-[80px] flex items-center justify-center text-center" href="${hero.ctas[0][1]}"><i data-lucide="sparkles"></i>${hero.ctas[0][0]}</a>
-              <a class="btn-secondary px-8 py-5 text-base w-full sm:w-64 min-h-[80px] flex items-center justify-center text-center" href="${hero.ctas[1][1]}"><i data-lucide="calendar-check"></i>${hero.ctas[1][0]}</a>
+        <div class="site-shell py-12 lg:py-24">
+          <div class="grid gap-12 lg:grid-cols-[1.1fr_0.9fr] items-center">
+            <div class="reveal flex flex-col items-center text-center lg:items-start lg:text-left">
+              <span class="eyebrow">${hero.eyebrow}</span>
+              <h1 class="hero-title mt-6">${highlightLastWord(hero.title)}</h1>
+              <p class="hero-copy mt-7">${hero.copy}</p>
+              <div class="hero-actions mt-9 flex flex-col sm:flex-row flex-wrap justify-center lg:justify-start items-stretch gap-4 w-full">
+                <a class="btn-primary px-6 py-5 text-base w-full sm:w-auto sm:min-w-[256px] whitespace-nowrap min-h-[64px] sm:min-h-[80px] flex items-center justify-center text-center" href="${hero.ctas[0][1]}"><i data-lucide="sparkles"></i>${hero.ctas[0][0]}</a>
+                <a class="btn-secondary px-6 py-5 text-base w-full sm:w-auto sm:min-w-[256px] whitespace-nowrap min-h-[64px] sm:min-h-[80px] flex items-center justify-center text-center" href="${hero.ctas[1][1]}"><i data-lucide="calendar-check"></i>${hero.ctas[1][0]}</a>
+              </div>
+            </div>
+            <div class="reveal flex justify-center w-full">
+              <div class="image-frame aspect-[4/3] w-full max-w-xl relative">
+                <img src="${hero.image}" alt="${hero.title}" class="w-full h-full object-cover" />
+              </div>
             </div>
           </div>
         </div>
@@ -871,22 +879,61 @@
     `;
   }
 
+  function renderFullWidthSection(section, content) {
+    return `
+      <section class="section" ${section.id ? `id="${section.id}"` : ""}>
+        <div class="site-shell">
+          <div class="w-full flex flex-col items-center">
+            ${content}
+          </div>
+        </div>
+      </section>
+    `;
+  }
+
+  function renderSplitLayout(section, index, contentHTML, imgUrl) {
+    const isEven = index % 2 === 0;
+    const orderClassContent = isEven ? "lg:order-1" : "lg:order-2";
+    const orderClassImage = isEven ? "lg:order-2" : "lg:order-1";
+    
+    return `
+      <section class="section" ${section.id ? `id="${section.id}"` : ""}>
+        <div class="site-shell">
+          <div class="grid gap-12 lg:grid-cols-[1.1fr_0.9fr] items-center">
+            <div class="w-full flex flex-col ${orderClassContent}">
+              ${contentHTML}
+            </div>
+            <div class="reveal w-full ${orderClassImage} flex justify-center">
+              <div class="image-frame aspect-[4/5] w-full max-w-md shadow-lg">
+                <img src="${imgUrl}" alt="${section.title || 'Studio detail'}" class="w-full h-full object-cover" loading="lazy" data-lightbox />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    `;
+  }
+
   function renderFeatureSection(section, index) {
-    const content = `
-      <div class="w-full">
-        ${renderHeading(section)}
-        <div class="mt-8 grid gap-4">
-          ${(section.items || []).map((entry) => `
-            <article class="paper-card reveal pt-10 p-5 text-center">
-              <div class="washi-strip"></div>
-              <h3 class="font-display text-2xl font-bold">${entry.title}</h3>
-              <p class="section-copy mt-2">${entry.text}</p>
-            </article>
-          `).join("")}
+    const itemsHTML = (section.items || []).map((entry) => `
+      <div class="reveal mt-6 border-b border-[color:var(--line)] pb-4 last:border-0 last:pb-0">
+        <h3 class="font-display text-xl font-medium text-[color:var(--ink)]">${entry.title}</h3>
+        <p class="section-copy mt-2 text-sm">${entry.text}</p>
+      </div>
+    `).join("");
+
+    const contentHTML = `
+      <div class="flex flex-col text-center lg:text-left lg:items-start w-full">
+        <span class="eyebrow">${section.eyebrow}</span>
+        <h2 class="section-title mt-5 lg:mx-0">${section.title}</h2>
+        <p class="section-copy mt-5 max-w-xl lg:mx-0">${section.copy}</p>
+        <div class="mt-8 w-full text-left">
+          ${itemsHTML}
         </div>
       </div>
     `;
-    return splitSection(section, index, content);
+    const imgUrl = section.images && section.images[0] ? section.images[0] : imageSets.paper[0];
+    return renderSplitLayout(section, index, contentHTML, imgUrl);
   }
 
   function renderCardsSection(section, index) {
@@ -898,7 +945,7 @@
         </div>
       </div>
     `;
-    return splitSection(section, index, content);
+    return renderFullWidthSection(section, content);
   }
 
   function renderSliderSection(section, index) {
@@ -915,7 +962,7 @@
         </div>
       </div>
     `;
-    return splitSection(section, index, content);
+    return renderFullWidthSection(section, content);
   }
 
   function renderProductCard(card) {
@@ -923,116 +970,93 @@
       <article class="product-card reveal overflow-hidden p-3 h-full flex flex-col">
         <div class="image-frame aspect-[4/3] shrink-0">
           <img src="${card.img}" alt="${card.title}" loading="lazy" data-lightbox />
-          <div class="gallery-overlay"><span class="text-sm font-bold">${card.tag}</span></div>
+          <div class="gallery-overlay"><span class="text-sm font-medium">${card.tag}</span></div>
         </div>
         <div class="p-3 text-center flex flex-col grow">
           <div class="product-meta mb-3 flex flex-wrap justify-center gap-2">
             <span class="tag-pill">${card.meta}</span>
             <span class="tag-pill">${card.price}</span>
           </div>
-          <h3 class="product-title font-display text-2xl font-bold leading-tight">${card.title}</h3>
+          <h3 class="product-title font-display text-lg font-medium leading-tight whitespace-nowrap overflow-hidden text-ellipsis">${card.title}</h3>
           <p class="section-copy mt-2 text-sm grow">${card.text}</p>
         </div>
       </article>
     `;
   }
 
-  function splitSection(section, index, content) {
-    const media = `<div class="reveal mt-16 flex justify-center w-full">${renderImageStack(section.images || imageSets.paper)}</div>`;
-    return `
-      <section class="section" ${section.id ? `id="${section.id}"` : ""}>
-        <div class="site-shell flex flex-col items-center">
-          <div class="w-full flex flex-col items-center">
-            ${content}
-          </div>
-          ${media}
-        </div>
-      </section>
-    `;
-  }
-
-  function renderImageStack(images) {
-    const safeImages = images.length >= 3 ? images : [...images, ...imageSets.paper].slice(0, 3);
-    return `
-      <div class="image-stack">
-        ${safeImages.slice(0, 3).map((src, index) => `
-          <figure class="image-frame">
-            <img src="${src}" alt="Paper craft visual ${index + 1}" loading="lazy" data-lightbox />
-          </figure>
-        `).join("")}
-      </div>
-    `;
-  }
-
   function renderMasonrySection(section) {
-    return `
-      <section class="section" ${section.id ? `id="${section.id}"` : ""}>
-        <div class="site-shell">
-          <div class="flex flex-col items-center">
-            ${renderHeading(section)}
-          </div>
-          <div class="masonry mt-10">
-            ${section.images.map((src, index) => `
-              <figure class="masonry-item image-frame reveal" style="height:${index % 3 === 0 ? "360" : index % 3 === 1 ? "460" : "300"}px">
-                <img src="${src}" alt="${section.title} ${index + 1}" loading="lazy" data-lightbox />
-                <figcaption class="gallery-overlay">
-                  <strong>${index % 2 === 0 ? "Layer idea" : "Studio detail"}</strong>
-                  <span class="mt-1 block text-sm opacity-90">${index % 2 === 0 ? "Save for your next handmade page." : "Tap to preview the full visual."}</span>
-                </figcaption>
-              </figure>
-            `).join("")}
-          </div>
-        </div>
-      </section>
-    `;
-  }
-
-  function renderEventsSection(section, index) {
     const content = `
-      <div>
+      <div class="w-full">
         ${renderHeading(section)}
-        <div class="mt-8 grid gap-4">
-          ${section.items.map((event) => `
-            <article class="event-card reveal p-5">
-              <div class="flex flex-col items-center text-center gap-6">
-                <div>
-                  <span class="tag-pill">${event.date} - ${event.time}</span>
-                  <h3 class="mt-4 font-display text-2xl font-bold">${event.title}</h3>
-                  <p class="section-copy mt-2">${event.text}</p>
-                </div>
-                <div class="mt-4 flex justify-center">
-                  <a class="btn-secondary w-full sm:w-64 px-8 text-sm" href="contact.html"><i data-lucide="ticket"></i>Register</a>
-                </div>
-              </div>
-            </article>
+        <div class="masonry mt-10">
+          ${section.images.map((src, index) => `
+            <figure class="masonry-item image-frame reveal" style="height:${index % 3 === 0 ? "360" : index % 3 === 1 ? "460" : "300"}px">
+              <img src="${src}" alt="${section.title} ${index + 1}" loading="lazy" data-lightbox />
+              <figcaption class="gallery-overlay">
+                <strong>${index % 2 === 0 ? "Layer idea" : "Studio detail"}</strong>
+                <span class="mt-1 block text-sm opacity-90">${index % 2 === 0 ? "Save for your next handmade page." : "Tap to preview the full visual."}</span>
+              </figcaption>
+            </figure>
           `).join("")}
         </div>
       </div>
     `;
-    return splitSection(section, index, content);
+    return renderFullWidthSection(section, content);
+  }
+
+  function renderEventsSection(section, index) {
+    const listHTML = section.items.map((event) => `
+      <article class="event-card reveal p-4 mt-4 first:mt-0">
+        <div class="flex flex-col sm:flex-row items-center sm:justify-between gap-4">
+          <div class="text-center sm:text-left">
+            <span class="tag-pill">${event.date} - ${event.time}</span>
+            <h3 class="mt-2 font-display text-lg font-medium whitespace-nowrap">${event.title}</h3>
+            <p class="section-copy mt-1 text-xs">${event.text}</p>
+          </div>
+          <div class="shrink-0">
+            <a class="btn-secondary px-5 py-2 !min-h-[44px] !min-w-fit text-xs flex items-center justify-center gap-2" href="contact.html"><i data-lucide="ticket"></i>Register</a>
+          </div>
+        </div>
+      </article>
+    `).join("");
+
+    const contentHTML = `
+      <div class="flex flex-col text-center lg:text-left lg:items-start w-full">
+        <span class="eyebrow">${section.eyebrow}</span>
+        <h2 class="section-title mt-5 lg:mx-0">${section.title}</h2>
+        <p class="section-copy mt-5 max-w-xl lg:mx-0 mb-6">${section.copy}</p>
+        <div class="w-full">
+          ${listHTML}
+        </div>
+      </div>
+    `;
+    const imgUrl = section.images && section.images[0] ? section.images[0] : imageSets.workshop[0];
+    return renderSplitLayout(section, index, contentHTML, imgUrl);
   }
 
   function renderTestimonialsSection(section, index) {
     const content = `
-      <div>
+      <div class="w-full">
         ${renderHeading(section)}
-        <div class="mt-8 grid gap-4">
+        <div class="mt-8 grid gap-5 md:grid-cols-3">
           ${section.items.map((entry) => `
-            <blockquote class="testimonial-card reveal p-6 text-center">
-              <i class="text-[color:var(--brand-rose)] mx-auto block w-fit" data-lucide="quote"></i>
-              <p class="mt-4 font-display text-2xl leading-snug">${entry.text}</p>
-              <footer class="mt-4 text-sm font-bold text-[color:var(--muted)]">${entry.author}</footer>
+            <blockquote class="testimonial-card reveal p-6 text-center h-full flex flex-col justify-between">
+              <div>
+                <i class="text-[color:var(--brand-rose)] mx-auto block w-fit mb-4" data-lucide="quote"></i>
+                <p class="font-display text-xl leading-snug">${entry.text}</p>
+              </div>
+              <footer class="mt-6 text-sm font-medium text-[color:var(--muted)] border-t border-[color:var(--line)] pt-3">${entry.author}</footer>
             </blockquote>
           `).join("")}
         </div>
       </div>
     `;
-    return splitSection(section, index, content);
+    return renderFullWidthSection(section, content);
   }
 
   function renderPricingSection(section, index) {
     const content = `
-      <div>
+      <div class="w-full">
         ${renderHeading(section)}
         <div class="mt-8 grid gap-5 md:grid-cols-3">
           ${section.plans.map((planItem) => `
@@ -1040,8 +1064,8 @@
               <div class="pricing-badge mb-4">
                 ${planItem.popular ? `<span class="tag-pill mx-auto">Most Popular</span>` : ""}
               </div>
-              <h3 class="pricing-title font-display text-3xl font-bold leading-tight">${planItem.title}</h3>
-              <p class="pricing-price mt-3 text-4xl font-black text-[color:var(--brand-rose)]">${planItem.price}</p>
+              <h3 class="pricing-title font-display text-2xl font-medium leading-tight whitespace-nowrap">${planItem.title}</h3>
+              <p class="pricing-price mt-3 text-4xl font-medium text-[color:var(--brand-rose)]">${planItem.price}</p>
               <p class="pricing-text section-copy mt-3 text-sm">${planItem.text}</p>
               <ul class="mt-8 grid gap-3 text-sm text-[color:var(--muted)] text-center grow mx-auto w-fit">
                 ${planItem.features.map((feature) => `<li class="flex items-center justify-center gap-2"><i class="size-4 shrink-0 text-[color:var(--brand-sage)]" data-lucide="check"></i><span>${feature}</span></li>`).join("")}
@@ -1054,50 +1078,55 @@
         </div>
       </div>
     `;
-    return splitSection(section, index, content);
+    return renderFullWidthSection(section, content);
   }
 
   function renderComparisonSection(section, index) {
     const content = `
-      <div>
+      <div class="w-full">
         ${renderHeading(section)}
-        <div class="comparison-table reveal mt-8">
+        <div class="comparison-table reveal mt-8 w-full">
           <table>
             <thead>
               <tr>${(section.headers || section.rows[0].map((_, col) => col === 0 ? "Detail" : `Option ${col}`)).map((heading) => `<th>${heading}</th>`).join("")}</tr>
             </thead>
             <tbody>
-              ${section.rows.map((row) => `<tr>${row.map((cell, cellIndex) => `<td class="${cellIndex === 0 ? "font-bold text-[color:var(--ink)]" : "text-[color:var(--muted)]"}">${cell}</td>`).join("")}</tr>`).join("")}
+              ${section.rows.map((row) => `<tr>${row.map((cell, cellIndex) => `<td class="${cellIndex === 0 ? "font-medium text-[color:var(--ink)]" : "text-[color:var(--muted)]"}">${cell}</td>`).join("")}</tr>`).join("")}
             </tbody>
           </table>
         </div>
       </div>
     `;
-    return splitSection(section, index, content);
+    return renderFullWidthSection(section, content);
   }
 
   function renderFaqSection(section, index) {
-    const content = `
-      <div class="w-full">
-        ${renderHeading(section)}
-        <div class="mt-8 grid gap-4">
-          ${section.faqs.map((entry, itemIndex) => `
-            <article class="faq-item paper-card reveal p-5 ${itemIndex === 0 ? "is-open" : ""}">
-              <button class="flex w-full items-center justify-center gap-4 text-center" type="button" data-faq-toggle>
-                <span class="font-display text-xl font-bold">${entry.question}</span>
-                <i data-lucide="chevron-down"></i>
-              </button>
-              <div class="faq-panel">
-                <div>
-                  <p class="section-copy pt-4 text-center">${entry.answer}</p>
-                </div>
-              </div>
-            </article>
-          `).join("")}
+    const faqListHTML = section.faqs.map((entry, itemIndex) => `
+      <article class="faq-item paper-card reveal p-4 mt-3 first:mt-0 ${itemIndex === 0 ? "is-open" : ""}">
+        <button class="flex w-full items-center justify-between gap-4 text-left" type="button" data-faq-toggle>
+          <span class="font-display text-lg font-medium whitespace-nowrap">${entry.question}</span>
+          <i data-lucide="chevron-down"></i>
+        </button>
+        <div class="faq-panel">
+          <div>
+            <p class="section-copy pt-3 text-sm text-left">${entry.answer}</p>
+          </div>
+        </div>
+      </article>
+    `).join("");
+
+    const contentHTML = `
+      <div class="flex flex-col text-center lg:text-left lg:items-start w-full">
+        <span class="eyebrow">${section.eyebrow}</span>
+        <h2 class="section-title mt-5 lg:mx-0">${section.title}</h2>
+        <p class="section-copy mt-5 max-w-xl lg:mx-0 mb-6">${section.copy}</p>
+        <div class="w-full">
+          ${faqListHTML}
         </div>
       </div>
     `;
-    return splitSection(section, index, content);
+    const imgUrl = section.images && section.images[0] ? section.images[0] : imageSets.paper[0];
+    return renderSplitLayout(section, index, contentHTML, imgUrl);
   }
 
   function renderCalendarSection(section, index) {
@@ -1112,46 +1141,65 @@
     const cells = Array.from({ length: 31 }, (_, offset) => offset + 1).map((day) => `
       <div class="calendar-cell ${featured[day] ? "featured" : ""}">
         <strong>${day}</strong>
-        ${featured[day] ? `<span class="mt-2 block font-bold">${featured[day]}</span>` : ""}
+        ${featured[day] ? `<span class="mt-2 block font-medium">${featured[day]}</span>` : ""}
       </div>
     `).join("");
-    const content = `
-      <div>
-        ${renderHeading(section)}
-        <div class="paper-card reveal mt-8 p-4">
-          <div class="mb-4 flex items-center justify-between gap-3">
-            <h3 class="font-display text-2xl font-bold">May 2026</h3>
-            <span class="tag-pill">Featured dates</span>
-          </div>
-          <div class="calendar-grid text-center text-xs font-bold text-[color:var(--muted)]">
-            ${["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].map((day) => `<div>${day}</div>`).join("")}
-          </div>
-          <div class="calendar-grid mt-2">${blanks}${cells}</div>
+    
+    const calendarCardHTML = `
+      <div class="paper-card reveal p-4 w-full">
+        <div class="mb-4 flex items-center justify-between gap-3">
+          <h3 class="font-display text-xl font-medium whitespace-nowrap">May 2026</h3>
+          <span class="tag-pill">Featured dates</span>
+        </div>
+        <div class="calendar-grid text-center text-xs font-medium text-[color:var(--muted)]">
+          ${["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].map((day) => `<div>${day}</div>`).join("")}
+        </div>
+        <div class="calendar-grid mt-2">${blanks}${cells}</div>
+      </div>
+    `;
+
+    const contentHTML = `
+      <div class="flex flex-col text-center lg:text-left lg:items-start w-full">
+        <span class="eyebrow">${section.eyebrow}</span>
+        <h2 class="section-title mt-5 lg:mx-0">${section.title}</h2>
+        <p class="section-copy mt-5 max-w-xl lg:mx-0 mb-6">${section.copy}</p>
+        <div class="w-full">
+          ${calendarCardHTML}
         </div>
       </div>
     `;
-    return splitSection(section, index, content);
+    const imgUrl = section.images && section.images[0] ? section.images[0] : imageSets.studio[0];
+    return renderSplitLayout(section, index, contentHTML, imgUrl);
   }
 
   function renderContactSection(section, index) {
-    const content = `
-      <div>
-        ${renderHeading(section)}
-        <form class="paper-card reveal mt-8 grid gap-4 p-5" data-contact-form>
-          <div class="grid gap-4 sm:grid-cols-2">
-            <label class="grid gap-2 text-sm font-bold text-center">Name<input class="contact-input" name="name" placeholder="Your name" required /></label>
-            <label class="grid gap-2 text-sm font-bold text-center">Email<input class="contact-input" type="email" name="email" placeholder="you@example.com" required /></label>
-          </div>
-          <label class="grid gap-2 text-sm font-bold text-center">Topic<select class="contact-input" name="topic"><option>Workshop registration</option><option>Custom kit request</option><option>Product question</option><option>Private event</option></select></label>
-          <label class="grid gap-2 text-sm font-bold text-center">Message<textarea class="contact-input min-h-36" name="message" placeholder="Tell us about the project, workshop, or supplies you are interested in." required></textarea></label>
-          <div class="mt-4 flex justify-center">
-            <button class="btn-primary w-full sm:w-64 px-6 py-4 text-sm" type="submit"><i data-lucide="send"></i>Send Message</button>
-          </div>
-          <p class="hidden text-sm font-bold text-[color:var(--brand-sage)] text-center" data-form-status>Thanks. Your message is ready for the studio team.</p>
-        </form>
+    const formHTML = `
+      <form class="paper-card reveal grid gap-4 p-5 w-full" data-contact-form>
+        <div class="grid gap-4 sm:grid-cols-2">
+          <label class="grid gap-2 text-sm font-medium text-center">Name<input class="contact-input" name="name" placeholder="Your name" required /></label>
+          <label class="grid gap-2 text-sm font-medium text-center">Email<input class="contact-input" type="email" name="email" placeholder="you@example.com" required /></label>
+        </div>
+        <label class="grid gap-2 text-sm font-medium text-center">Topic<select class="contact-input" name="topic"><option>Workshop registration</option><option>Custom kit request</option><option>Product question</option><option>Private event</option></select></label>
+        <label class="grid gap-2 text-sm font-medium text-center">Message<textarea class="contact-input min-h-36" name="message" placeholder="Tell us about the project, workshop, or supplies you are interested in." required></textarea></label>
+        <div class="mt-4 flex justify-center">
+          <button class="btn-primary w-full sm:w-64 px-6 py-4 text-sm" type="submit"><i data-lucide="send"></i>Send Message</button>
+        </div>
+        <p class="hidden text-sm font-medium text-[color:var(--brand-sage)] text-center" data-form-status>Thanks. Your message is ready for the studio team.</p>
+      </form>
+    `;
+
+    const contentHTML = `
+      <div class="flex flex-col text-center lg:text-left lg:items-start w-full">
+        <span class="eyebrow">${section.eyebrow}</span>
+        <h2 class="section-title mt-5 lg:mx-0">${section.title}</h2>
+        <p class="section-copy mt-5 max-w-xl lg:mx-0 mb-6">${section.copy}</p>
+        <div class="w-full">
+          ${formHTML}
+        </div>
       </div>
     `;
-    return splitSection(section, index, content);
+    const imgUrl = section.images && section.images[0] ? section.images[0] : imageSets.studio[0];
+    return renderSplitLayout(section, index, contentHTML, imgUrl);
   }
 
   function renderAuthSection(section, index) {
@@ -1161,41 +1209,41 @@
         <form class="paper-card reveal grid gap-4 p-6" data-auth-form>
           <a href="index.html" class="flex flex-col items-center gap-2 mb-6 text-center transition-opacity hover:opacity-80" aria-label="Back to home">
             <span class="brand-mark mb-1"><i data-lucide="scissors"></i></span>
-            <span class="font-display text-2xl font-bold">Paperie & Petal</span>
+            <span class="font-display text-xl font-medium whitespace-nowrap">Paperie & Petal</span>
           </a>
           <div class="text-center mb-5">
             <span class="eyebrow mx-auto">${section.eyebrow}</span>
-            <h2 class="font-display text-3xl font-bold mt-4 leading-tight">${section.title}</h2>
+            <h2 class="font-display text-2xl font-medium mt-4 leading-tight whitespace-nowrap">${section.title}</h2>
             <p class="section-copy mt-2 text-sm">${section.copy}</p>
           </div>
           ${!isLogin ? `
-            <div class="grid gap-2 text-sm font-bold text-left">
+            <div class="grid gap-2 text-sm font-medium text-left">
               Full Name
               <input class="contact-input" name="name" placeholder="Enter your full name" required />
             </div>
           ` : ""}
-          <div class="grid gap-2 text-sm font-bold text-left">
+          <div class="grid gap-2 text-sm font-medium text-left">
             Email Address
             <input class="contact-input" type="email" name="email" placeholder="you@example.com" required />
           </div>
-          <div class="grid gap-2 text-sm font-bold text-left">
+          <div class="grid gap-2 text-sm font-medium text-left">
             Password
             <input class="contact-input" type="password" name="password" placeholder="••••••••" required />
             ${isLogin ? `
               <div class="flex justify-end -mt-1">
-                <a href="#" class="text-[10px] font-bold text-[color:var(--brand-rose)] hover:underline transition-colors hover:text-[color:var(--brand-sage)]">Forgot password?</a>
+                <a href="#" class="text-[10px] font-medium text-[color:var(--brand-rose)] hover:underline transition-colors hover:text-[color:var(--brand-sage)]">Forgot password?</a>
               </div>
             ` : ""}
           </div>
           ${!isLogin ? `
-            <div class="grid gap-2 text-sm font-bold text-left">
+            <div class="grid gap-2 text-sm font-medium text-left">
               Confirm Password
               <input class="contact-input" type="password" name="confirm-password" placeholder="••••••••" required />
             </div>
           ` : ""}
           ${!isLogin ? `
             <div class="text-[10px] text-[color:var(--muted)] text-center px-4 mt-1">
-              By creating an account, you agree to our <a href="#" class="font-bold text-[color:var(--brand-rose)] hover:underline transition-colors hover:text-[color:var(--brand-sage)]">Terms and Conditions</a>.
+              By creating an account, you agree to our <a href="#" class="font-medium text-[color:var(--brand-rose)] hover:underline transition-colors hover:text-[color:var(--brand-sage)]">Terms and Conditions</a>.
             </div>
           ` : ""}
           <button class="btn-primary w-full px-6 py-4 text-sm mt-2" type="submit">
@@ -1205,7 +1253,7 @@
 
           <div class="relative flex items-center justify-center my-2">
             <div class="absolute inset-0 flex items-center"><div class="w-full border-t border-[color:var(--line)]"></div></div>
-            <span class="relative bg-[color:var(--paper)] px-3 text-[10px] font-bold text-[color:var(--muted)] uppercase tracking-widest">Or continue with</span>
+            <span class="relative bg-[color:var(--paper)] px-3 text-[10px] font-medium text-[color:var(--muted)] uppercase tracking-widest">Or continue with</span>
           </div>
 
           <div class="grid grid-cols-2 gap-3">
@@ -1222,17 +1270,15 @@
           </div>
           <div class="mt-4 text-center text-sm text-[color:var(--muted)]">
             ${isLogin ? `
-              New to Paperie & Petal? <a href="signup.html" class="font-bold text-[color:var(--brand-rose)] hover:underline">Create an account</a>
+              New to Paperie & Petal? <a href="signup.html" class="font-medium text-[color:var(--brand-rose)] hover:underline">Create an account</a>
             ` : `
-              Already a member? <a href="login.html" class="font-bold text-[color:var(--brand-rose)] hover:underline">Log in here</a>
+              Already a member? <a href="login.html" class="font-medium text-[color:var(--brand-rose)] hover:underline">Log in here</a>
             `}
           </div>
-          <p class="hidden text-sm font-bold text-[color:var(--brand-sage)] text-center mt-4" data-form-status>
+          <p class="hidden text-sm font-medium text-[color:var(--brand-sage)] text-center mt-4" data-form-status>
             ${isLogin ? "Login successful! Redirecting to your dashboard..." : "Account created! Welcome to the studio."}
           </p>
-          <div class="mt-8 border-t border-[color:var(--line)] pt-6 text-center">
-            <a href="index.html" class="nav-link text-xs"><i data-lucide="arrow-left"></i>Back to Home</a>
-          </div>
+
         </form>
       </div>
     `;
@@ -1291,7 +1337,7 @@
 
     const isRtl = document.documentElement.getAttribute("dir") === "rtl";
     document.querySelectorAll("[data-rtl-toggle]").forEach((button) => {
-      button.innerHTML = `<span class="text-[10px] font-bold">RTL</span>`;
+      button.innerHTML = `<span class="text-[10px] font-medium">RTL</span>`;
     });
   }
 
@@ -1312,6 +1358,15 @@
   }
 
   function setupSliders() {
+    const resetScroll = () => {
+      document.querySelectorAll("[data-slider]").forEach((slider) => {
+        slider.scrollLeft = 0;
+      });
+    };
+
+    resetScroll();
+    window.addEventListener("load", resetScroll);
+
     document.querySelectorAll("[data-slider-prev], [data-slider-next]").forEach((button) => {
       button.addEventListener("click", () => {
         const id = button.dataset.sliderPrev || button.dataset.sliderNext;
