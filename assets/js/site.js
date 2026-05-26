@@ -1,21 +1,22 @@
 (() => {
   const image = {
-    journal: "assets/images/vintage_journal.png",
-    desk: "assets/images/vintage_journal.png",
-    hands: "assets/images/scrapbook_hands.png",
-    redTools: "assets/images/craft_tools.png",
-    goldTools: "assets/images/craft_tools.png",
-    pastel: "assets/images/paper_textures.png",
-    workshop: "assets/images/scrapbook_hands.png",
-    handmade: "assets/images/paper_textures.png",
-    texture: "assets/images/paper_textures.png",
-    floralBook: "assets/images/vintage_journal.png",
-    storage: "assets/images/craft_tools.png",
-    washi: "assets/images/craft_tools.png",
-    vintage: "assets/images/vintage_journal.png",
-    collage: "assets/images/scrapbook_hands.png",
-    openBook: "assets/images/vintage_journal.png",
-    kit: "assets/images/craft_kit.png"
+    journal:    "assets/images/vintage_journal.png",
+    desk:       "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=800&q=80",
+    hands:      "assets/images/scrapbook_hands.png",
+    redTools:   "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=800&q=80",
+    goldTools:  "assets/images/craft_tools.png",
+    pastel:     "https://images.unsplash.com/photo-1518640467707-6811f4a6ab73?auto=format&fit=crop&w=800&q=80",
+    workshop:   "https://images.unsplash.com/photo-1508615039623-a25605d2b022?auto=format&fit=crop&w=800&q=80",
+    handmade:   "assets/images/handmade.png",
+    texture:    "assets/images/paper_textures.png",
+    floralBook: "assets/images/floral_book.png",
+    storage:    "assets/images/craft_storage.png",
+    tweezers:   "assets/images/detail_tweezers.png",
+    washi:      "assets/images/washi_tapes.png",
+    vintage:    "https://images.unsplash.com/photo-1553028826-f4804a6dba3b?auto=format&fit=crop&w=800&q=80",
+    collage:    "https://images.unsplash.com/photo-1606761568499-6d2451b23c66?auto=format&fit=crop&w=800&q=80",
+    openBook:   "https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=800&q=80",
+    kit:        "assets/images/craft_kit.png"
   };
 
   const imageSets = {
@@ -72,7 +73,7 @@
             item("PetalPress Mini Die-Cut", "Compact plate system for tags, titles, and layered florals.", "machine", "$129", image.goldTools, "popular"),
             item("Soft-Edge Trimmer", "Clean cuts with measured guide rails and a cushioned grip.", "tool", "$29", image.hands, "studio"),
             item("Ribbon Score Board", "Crisp folds for envelopes, mini albums, and cards.", "board", "$32", image.redTools, "essential"),
-            item("Detail Tweezer Set", "Angled, rounded, and fine-tip tweezers for tiny embellishments.", "set", "$16", image.storage, "new")
+            item("Detail Tweezer Set", "Angled, rounded, and fine-tip tweezers for tiny embellishments.", "set", "$16", image.tweezers, "new")
           ]
         },
         {
@@ -790,10 +791,18 @@
               </div>
               <p class="section-copy mt-5 max-w-md">A boutique scrapbook supply and paper crafting studio for elegant collections, refined tools, workshops, and handmade inspiration.</p>
               <div class="mt-6 flex justify-center gap-2">
-                <a class="icon-btn" href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i data-lucide="instagram"></i></a>
-                <a class="icon-btn" href="https://pinterest.com" target="_blank" rel="noopener noreferrer" aria-label="Pinterest"><i data-lucide="pinterest"></i></a>
-                <a class="icon-btn" href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i data-lucide="facebook"></i></a>
-                <a class="icon-btn" href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i data-lucide="youtube"></i></a>
+                <a class="icon-btn" href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-instagram"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                </a>
+                <a class="icon-btn" href="https://pinterest.com" target="_blank" rel="noopener noreferrer" aria-label="Pinterest">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-pinterest"><path d="M8 22a18.23 18.23 0 0 0 2.2-7.8c-.8-1.2-1-3.1-.2-4.7 1.1-2.1 3.8-1.3 4.2 1 .3 1.8-.7 3.5-1.7 4.7-.9 1-2.2.8-3-.2-.9-1.2-.6-3.1.7-4 2-1.4 5.1-.3 5.4 2.1.3 2.8-1.2 5.4-3.3 5.7-2.5.4-4.7-1.5-4.7-3.9 0-4.2 3.5-7.6 8-6.9 3.6.6 6.2 3.8 6.2 7.4 0 5.3-3.8 9-8.8 9-2 0-4.1-.7-5.6-1.9l1-4.1"/></svg>
+                </a>
+                <a class="icon-btn" href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-facebook"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                </a>
+                <a class="icon-btn" href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-youtube"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17z"/><polygon points="10 15 15 12 10 9 10 15"/></svg>
+                </a>
               </div>
             </div>
             ${footerColumn("Shop", [["Collections", "collections.html"], ["Craft Tools", "craft-tools.html"], ["Pricing", "pricing.html"]])}
@@ -1230,8 +1239,12 @@
             Password
             <input class="contact-input" type="password" name="password" placeholder="••••••••" required />
             ${isLogin ? `
-              <div class="flex justify-end -mt-1">
-                <a href="#" class="text-[10px] font-medium text-[color:var(--brand-rose)] hover:underline transition-colors hover:text-[color:var(--brand-sage)]">Forgot password?</a>
+              <div class="flex items-center justify-between mt-1">
+                <label class="flex items-center gap-2 text-[11px] font-medium text-[color:var(--muted)] cursor-pointer select-none">
+                  <input type="checkbox" name="remember" class="w-4 h-4 rounded border-[color:var(--line)] bg-[color:var(--paper)] accent-[#d9778b] cursor-pointer" />
+                  Remember me
+                </label>
+                <a href="#" class="text-[11px] font-medium text-[color:var(--brand-rose)] hover:underline transition-colors hover:text-[color:var(--brand-sage)]">Forgot password?</a>
               </div>
             ` : ""}
           </div>
