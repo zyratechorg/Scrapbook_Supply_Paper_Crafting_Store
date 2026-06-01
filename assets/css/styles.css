@@ -541,6 +541,10 @@ button:hover .brand-mark svg,
   break-inside: avoid;
 }
 
+.masonry-item.reveal {
+  transform: none !important;
+}
+
 .gallery-overlay {
   position: absolute;
   inset: auto 0 0;
