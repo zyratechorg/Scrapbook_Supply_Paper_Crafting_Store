@@ -6,14 +6,14 @@
     redTools:   "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=800&q=80",
     goldTools:  "assets/images/craft_tools.png",
     pastel:     "https://images.unsplash.com/photo-1518640467707-6811f4a6ab73?auto=format&fit=crop&w=800&q=80",
-    workshop:   "https://images.unsplash.com/photo-1508615039623-a25605d2b022?auto=format&fit=crop&w=800&q=80",
+    workshop:   "assets/images/workshop.png",
     handmade:   "assets/images/handmade.png",
     texture:    "assets/images/paper_textures.png",
     floralBook: "assets/images/floral_book.png",
     storage:    "assets/images/craft_storage.png",
     tweezers:   "assets/images/detail_tweezers.png",
     washi:      "assets/images/washi_tapes.png",
-    vintage:    "https://images.unsplash.com/photo-1553028826-f4804a6dba3b?auto=format&fit=crop&w=800&q=80",
+    vintage:    "https://i.pinimg.com/736x/49/68/f3/4968f35352ae8cf42819a4ae7250b34a.jpg",
     collage:    "https://images.unsplash.com/photo-1606761568499-6d2451b23c66?auto=format&fit=crop&w=800&q=80",
     openBook:   "https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=800&q=80",
     kit:        "assets/images/craft_kit.png"
@@ -90,9 +90,9 @@
           copy: "Small-group sessions include materials, technique demos, table space, and a gentle creative pace.",
           images: imageSets.workshop,
           items: [
-            eventItem("Memory Keeper Crop Night", "May 16", "6:00 PM", "Layered layouts, shared supplies, and a tea bar."),
-            eventItem("Die-Cut Florals Lab", "May 22", "4:30 PM", "Build dimensional petals, vines, and title clusters."),
-            eventItem("Washi Weekend", "May 30", "11:00 AM", "Pattern mixing, tape borders, tabs, and mini albums.")
+            eventItem("Memory Keeper Crop Night", "May 16", "6:00 PM", "Layered layouts, shared supplies, and a tea bar.", image.hands),
+            eventItem("Die-Cut Florals Lab", "May 22", "4:30 PM", "Build dimensional petals, vines, and title clusters.", image.floralBook),
+            eventItem("Washi Weekend", "May 30", "11:00 AM", "Pattern mixing, tape borders, tabs, and mini albums.", image.washi)
           ]
         },
         {
@@ -148,7 +148,7 @@
           eyebrow: "Layered inspiration boards",
           title: "A gallery built for saving, pinning, and recreating.",
           copy: "Browse dimensional clusters, textured borders, pocket pages, and editorial still life ideas.",
-          images: [image.journal, image.floralBook, image.washi, image.collage, image.pastel, image.openBook, image.handmade]
+          images: [image.journal, image.floralBook, image.washi, image.collage, image.pastel, image.openBook, image.handmade, image.vintage, image.texture]
         },
         {
           kind: "slider",
@@ -170,9 +170,9 @@
           copy: "Our crop events combine guided demos with generous open making time and boutique supplies at each table.",
           images: imageSets.workshop,
           items: [
-            eventItem("Cinematic Crop Retreat", "June 6", "10:00 AM", "A full-day album sprint with curated kits and lunch."),
-            eventItem("Paper Florals Intensive", "June 13", "1:00 PM", "Dimensional die-cut petals, shaping, and composition."),
-            eventItem("Golden Hour Journal Club", "June 20", "5:30 PM", "Handmade inserts, pocket pages, and reflective prompts.")
+            eventItem("Cinematic Crop Retreat", "June 6", "10:00 AM", "A full-day album sprint with curated kits and lunch.", image.kit),
+            eventItem("Paper Florals Intensive", "June 13", "1:00 PM", "Dimensional die-cut petals, shaping, and composition.", image.goldTools),
+            eventItem("Golden Hour Journal Club", "June 20", "5:30 PM", "Handmade inserts, pocket pages, and reflective prompts.", image.journal)
           ]
         },
       ]
@@ -396,9 +396,9 @@
           copy: "Crop events include table space, shared tools, kit discounts, and gentle guidance from our studio hosts.",
           images: imageSets.workshop,
           items: [
-            eventItem("Open Crop Friday", "May 15", "5:30 PM", "Three-hour open table with shared tools and tea."),
-            eventItem("Family Album Saturday", "May 23", "10:00 AM", "Guided planning for heritage and milestone pages."),
-            eventItem("Mini Album Social", "May 29", "6:00 PM", "Build a pocket-sized keepsake with pre-cut supplies.")
+            eventItem("Open Crop Friday", "May 15", "5:30 PM", "Three-hour open table with shared tools and tea.", image.hands),
+            eventItem("Family Album Saturday", "May 23", "10:00 AM", "Guided planning for heritage and milestone pages.", image.openBook),
+            eventItem("Mini Album Social", "May 29", "6:00 PM", "Build a pocket-sized keepsake with pre-cut supplies.", image.texture)
           ]
         },
         {
@@ -695,8 +695,8 @@
     return { title, text, meta, price, img, tag };
   }
 
-  function eventItem(title, date, time, text) {
-    return { title, date, time, text };
+  function eventItem(title, date, time, text, img) {
+    return { title, date, time, text, img };
   }
 
   function quote(text, author) {
@@ -1014,20 +1014,29 @@
   }
 
   function renderEventsSection(section, index) {
-    const listHTML = section.items.map((event) => `
-      <article class="event-card reveal p-4 mt-4 first:mt-0">
-        <div class="flex flex-col sm:flex-row items-center sm:justify-between gap-4">
-          <div class="text-center sm:text-left">
-            <span class="tag-pill">${event.date} - ${event.time}</span>
-            <h3 class="mt-2 font-display text-lg font-medium whitespace-nowrap">${event.title}</h3>
-            <p class="section-copy mt-1 text-xs">${event.text}</p>
-          </div>
-          <div class="shrink-0">
-            <a class="btn-secondary px-5 py-2 !min-h-[44px] !min-w-fit text-xs flex items-center justify-center gap-2" href="contact.html"><i data-lucide="ticket"></i>Register</a>
-          </div>
+    const listHTML = section.items.map((event) => {
+      const imgHTML = event.img ? `
+        <div class="w-16 h-16 sm:w-20 sm:h-20 shrink-0 overflow-hidden rounded-xl border border-[color:var(--line)] bg-[color:var(--paper-soft)]">
+          <img src="${event.img}" alt="${event.title}" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" loading="lazy" />
         </div>
-      </article>
-    `).join("");
+      ` : "";
+
+      return `
+        <article class="event-card reveal p-4 mt-4 first:mt-0">
+          <div class="flex flex-col sm:flex-row items-center gap-4">
+            ${imgHTML}
+            <div class="grow text-center sm:text-left min-w-0">
+              <span class="tag-pill">${event.date} - ${event.time}</span>
+              <h3 class="mt-2 font-display text-lg font-medium whitespace-nowrap overflow-hidden text-ellipsis">${event.title}</h3>
+              <p class="section-copy mt-1 text-xs">${event.text}</p>
+            </div>
+            <div class="shrink-0 w-full sm:w-auto">
+              <a class="btn-secondary px-5 py-2 !min-h-[44px] !min-w-fit text-xs flex items-center justify-center gap-2 w-full sm:w-auto" href="contact.html"><i data-lucide="ticket"></i>Register</a>
+            </div>
+          </div>
+        </article>
+      `;
+    }).join("");
 
     const contentHTML = `
       <div class="flex flex-col text-center lg:text-left lg:items-start w-full">
@@ -1436,7 +1445,7 @@
           observer.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.13 });
+    }, { threshold: 0.02 });
     elements.forEach((element) => observer.observe(element));
   }
 
